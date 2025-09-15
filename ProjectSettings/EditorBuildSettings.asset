@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Packages/com.i5.virtualagents/Samples/BehaviourTree/6. Talking/TalkingBehaviourTreeSampleScene.unity
+    guid: 9fc3a92b08ee6777fa0acecf1514a449
+  - enabled: 1
+    path: Assets/Scenes/Main.unity
+    guid: c95854df3905c1d8c9bcb2c35e4275bb
+  m_configObjects: {}

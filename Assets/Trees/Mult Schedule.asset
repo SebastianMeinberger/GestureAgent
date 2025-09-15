@@ -1,0 +1,358 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6368154762202949429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: AgentLLMTask
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: Message
+        Value: Use parralel tool calls to first point out the url bar in meinberger.png
+          and then the name field in name-your-project.png
+        Description: 
+      - Key: Answer
+        Value: 
+        Description: 
+      - Key: Instructions
+        Value: 
+        Description: 
+      - Key: Previous ID
+        Value: 
+        Description: 
+      - Key: Own ID
+        Value: 
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializationOrder: 0200000002000000020000000200000002000000
+    exposeToLLM: 0101010101
+  serializedObjectType: i5.VirtualAgents.AgentTasks.AgentLLMTask
+  Guid: a8e6d4d026de71d1e8573877b1d2db09
+  Position: {x: -110, y: 250}
+  Children:
+  - {fileID: 5685970768706099674}
+--- !u!114 &-645085448561218057
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: ReadFromBlackboard
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: Source
+        Value: test
+        Description: 
+      - Key: Target
+        Value: test
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data:
+      - Key: Eager
+        Value: 0
+        Description: 
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializationOrder: 020000000200000005000000
+    exposeToLLM: 010101
+  serializedObjectType: i5.VirtualAgents.ReadFromBlackboard
+  Guid: 688274552906df4cfa83a5603db3b430
+  Position: {x: 118.999954, y: 250.00005}
+  Children:
+  - {fileID: 7114878439073143450}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3430e2b3fb448544d99baab57de75da2, type: 3}
+  m_Name: Mult Schedule
+  m_EditorClassIdentifier: 
+  description: 
+  rootNode: {fileID: 3281347162952316888}
+  Nodes:
+  - {fileID: 3281347162952316888}
+  - {fileID: 836454042424606561}
+  - {fileID: -6368154762202949429}
+  - {fileID: 5685970768706099674}
+  - {fileID: 7114878439073143450}
+  - {fileID: -645085448561218057}
+--- !u!114 &836454042424606561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: SequencerNode
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data: []
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializationOrder: 
+    exposeToLLM: 
+  serializedObjectType: i5.VirtualAgents.BehaviourTrees.SequencerNode
+  Guid: 8ac64efc9808e446bad3113ea2fd021e
+  Position: {x: 0, y: 125}
+  Children:
+  - {fileID: -6368154762202949429}
+  - {fileID: -645085448561218057}
+--- !u!114 &3281347162952316888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: RootNode
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data: []
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializationOrder: 
+    exposeToLLM: 
+  serializedObjectType: i5.VirtualAgents.BehaviourTrees.Visual.RootNode
+  Guid: 590ffc7b16fb6f1519b1c2ab6cfd5dd1
+  Position: {x: 0, y: -175}
+  Children:
+  - {fileID: 836454042424606561}
+--- !u!114 &5685970768706099674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: BehaviourTreeTask
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: d93df2d832c0df68b928c2d978f18297.Image Description
+        Value: 
+        Description: A description of the point on the image that should be pointed
+          at
+      - Key: d93df2d832c0df68b928c2d978f18297.Image Name
+        Value: 
+        Description: The name of an image that is referenced in one of the provided
+          markdown files.
+      - Key: 408986a8e710a94ecad795d176d84b42.Source
+        Value: X Pos
+        Description: 
+      - Key: 408986a8e710a94ecad795d176d84b42.Target
+        Value: X Pos
+        Description: 
+      - Key: f3e1d2740a7ef4dcdb36b4a92cda0915.Source
+        Value: Y Pos
+        Description: 
+      - Key: f3e1d2740a7ef4dcdb36b4a92cda0915.Target
+        Value: Y Pos
+        Description: 
+      - Key: 92d936e72a703acc081c63d09938c19d.Source
+        Value: Image Name
+        Description: 
+      - Key: 92d936e72a703acc081c63d09938c19d.Target
+        Value: Image Name
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data:
+      - Key: d93df2d832c0df68b928c2d978f18297.Canvas
+        Value: {fileID: 0}
+        Description: 
+    serializedBools:
+      data:
+      - Key: 408986a8e710a94ecad795d176d84b42.Eager
+        Value: 0
+        Description: 
+      - Key: f3e1d2740a7ef4dcdb36b4a92cda0915.Eager
+        Value: 0
+        Description: 
+      - Key: 92d936e72a703acc081c63d09938c19d.Eager
+        Value: 0
+        Description: 
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data:
+      - Key: Tree
+        Value: {fileID: 11400000, guid: 12466cfb6872ba8f6b128daef87e4f8a, type: 2}
+        Description: 
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializationOrder: 09000000040000000200000002000000020000000200000005000000020000000200000005000000020000000200000005000000
+    exposeToLLM: 01000101000000000000000000
+  serializedObjectType: i5.VirtualAgents.AgentTasks.BehaviourTreeTask
+  Guid: ca17516aae917a710925323e4bbbc2f0
+  Position: {x: -110, y: 375}
+  Children: []
+--- !u!114 &7114878439073143450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: DebugTask
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: message
+        Value: Debug task executed
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data:
+      - Key: fail
+        Value: 0
+        Description: 
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializationOrder: 0200000005000000
+    exposeToLLM: 0101
+  serializedObjectType: i5.VirtualAgents.AgentTasks.DebugTask
+  Guid: ce339b208121efd25a674b4dc568f2eb
+  Position: {x: 119.12522, y: 374.99997}
+  Children: []
