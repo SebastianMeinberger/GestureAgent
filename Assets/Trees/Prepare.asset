@@ -118,6 +118,78 @@ MonoBehaviour:
   Position: {x: 0, y: -175}
   Children:
   - {fileID: 2544681102468492584}
+--- !u!114 &-8021909397640460035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: BehaviourTreeTask
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data:
+      - Key: c9007c8dd2594cd9888fb0924d8552ec.Play Time
+        Value: 0
+        Description: 
+    serializedStrings:
+      data:
+      - Key: c9007c8dd2594cd9888fb0924d8552ec.Start Trigger
+        Value: Finished
+        Description: 
+      - Key: c9007c8dd2594cd9888fb0924d8552ec.Stop Trigger
+        Value: Dummy
+        Description: 
+      - Key: c9007c8dd2594cd9888fb0924d8552ec.Layer
+        Value: 
+        Description: 
+      - Key: c62660e2c77f2d796b69f61e73198650.Source
+        Value: Stop
+        Description: 
+      - Key: c62660e2c77f2d796b69f61e73198650.Target
+        Value: Stop
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data:
+      - Key: c9007c8dd2594cd9888fb0924d8552ec.Aim Target
+        Value: {fileID: 0}
+        Description: 
+    serializedBools:
+      data:
+      - Key: c9007c8dd2594cd9888fb0924d8552ec.Stop
+        Value: 0
+        Description: 
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data:
+      - Key: Tree
+        Value: {fileID: 11400000, guid: f20883e1e515b10359fe967fb66decea, type: 2}
+        Description: 
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 090000000200000002000000010000000400000002000000050000000200000002000000
+    exposeToLLM: 000000000000000000
+  serializedObjectType: i5.VirtualAgents.AgentTasks.BehaviourTreeTask
+  Guid: aefa581361416f7c394b4d1ebde736d5
+  Position: {x: -110, y: 1250}
+  Children: []
 --- !u!114 &-7995620669199240068
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -838,6 +910,7 @@ MonoBehaviour:
   - {fileID: 6294388913099574406}
   - {fileID: 1770360367494951436}
   - {fileID: 3195866247089596046}
+  - {fileID: -8021909397640460035}
 --- !u!114 &357945575905121293
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1868,6 +1941,7 @@ MonoBehaviour:
   - {fileID: -8775483825660976973}
   - {fileID: -5642908729318555506}
   - {fileID: 3195866247089596046}
+  - {fileID: -8021909397640460035}
 --- !u!114 &7346932603105184367
 MonoBehaviour:
   m_ObjectHideFlags: 0

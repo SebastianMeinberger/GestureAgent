@@ -1,0 +1,181 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9031806513786639877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: AgentAnimationTask
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data:
+      - Key: Play Time
+        Value: 0
+        Description: 
+    serializedStrings:
+      data:
+      - Key: Start Trigger
+        Value: ThumbsUp
+        Description: 
+      - Key: Stop Trigger
+        Value: Idle
+        Description: 
+      - Key: Layer
+        Value: 
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data:
+      - Key: Aim Target
+        Value: {fileID: 0}
+        Description: 
+    serializedBools:
+      data:
+      - Key: Stop
+        Value: 0
+        Description: 
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 020000000200000001000000040000000200000005000000
+    exposeToLLM: 000000000000
+  serializedObjectType: i5.VirtualAgents.AgentTasks.AgentAnimationTask
+  Guid: 0c6156c1e1910ee56945db6b84dadb2e
+  Position: {x: 0.0000076293945, y: 424.53778}
+  Children: []
+--- !u!114 &-2745337135935906070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: ReadFromBlackboard
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: Source
+        Value: Stop
+        Description: 
+      - Key: Target
+        Value: Stop
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 0200000002000000
+    exposeToLLM: 0000
+  serializedObjectType: i5.VirtualAgents.ReadFromBlackboard
+  Guid: a40c50074b7fe8f4d9013ac0b6bf98cf
+  Position: {x: -0.0001296997, y: 303.03976}
+  Children:
+  - {fileID: -9031806513786639877}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3430e2b3fb448544d99baab57de75da2, type: 3}
+  m_Name: ThumbsUp
+  m_EditorClassIdentifier: 
+  description: Emphasises an agreement or affirms an action.
+  rootNode: {fileID: 9046896896205589262}
+  Nodes:
+  - {fileID: 9046896896205589262}
+  - {fileID: -2745337135935906070}
+  - {fileID: -9031806513786639877}
+--- !u!114 &9046896896205589262
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: RootNode
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data: []
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 
+    exposeToLLM: 
+  serializedObjectType: i5.VirtualAgents.BehaviourTrees.Visual.RootNode
+  Guid: 1493bbe2e3cff1a6f80a0d9c6ad1b80e
+  Position: {x: 0, y: 0}
+  Children:
+  - {fileID: -2745337135935906070}

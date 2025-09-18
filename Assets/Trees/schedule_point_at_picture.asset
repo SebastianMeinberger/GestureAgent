@@ -1,5 +1,157 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8300754695264742564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: CheckForBlackboardVar
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: Target
+        Value: Stop
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 02000000
+    exposeToLLM: 00
+  serializedObjectType: i5.VirtualAgents.AgentTasks.CheckForBlackboardVar
+  Guid: 29365ed083c5b9b698a6ab854e5102cb
+  Position: {x: 220, y: 375}
+  Children: []
+--- !u!114 &-7413533012537157513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: ReadFromBlackboard
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: Source
+        Value: Position
+        Description: 
+      - Key: Target
+        Value: Destination
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 0200000002000000
+    exposeToLLM: 0000
+  serializedObjectType: i5.VirtualAgents.ReadFromBlackboard
+  Guid: d443fc422c79ed22185eb7e1ba2c7be6
+  Position: {x: 660, y: 500}
+  Children:
+  - {fileID: 4052921758057747876}
+--- !u!114 &-7259324506861581697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: ReadFromBlackboard
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: Source
+        Value: Position
+        Description: 
+      - Key: Target
+        Value: Destination
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 0200000002000000
+    exposeToLLM: 0000
+  serializedObjectType: i5.VirtualAgents.ReadFromBlackboard
+  Guid: d6ca8f192b4e64ece8e27e912da9a65a
+  Position: {x: 440, y: 500}
+  Children:
+  - {fileID: -5460006944950855055}
 --- !u!114 &-7178931956339018021
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46,7 +198,7 @@ MonoBehaviour:
     exposeToLLM: 00
   serializedObjectType: i5.VirtualAgents.AgentTasks.CheckForBlackboardVar
   Guid: 7faf6e4cbb3efc60697f9a9e775b3cc8
-  Position: {x: -110, y: 500}
+  Position: {x: -440, y: 500}
   Children: []
 --- !u!114 &-7040608458997648201
 MonoBehaviour:
@@ -91,9 +243,72 @@ MonoBehaviour:
     exposeToLLM: 
   serializedObjectType: i5.VirtualAgents.BehaviourTrees.InverterNode
   Guid: 6fa9d74d54aeb6f04b5bcecb18594a4a
-  Position: {x: -110, y: 375}
+  Position: {x: -440, y: 375}
   Children:
   - {fileID: -7178931956339018021}
+--- !u!114 &-5460006944950855055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: AdjustDistance
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data:
+      - Key: Destination
+        Value: {x: 0, y: 0, z: 0}
+        Description: 
+    serializedFloats:
+      data:
+      - Key: Target Speed
+        Value: -1
+        Description: 
+      - Key: Target Distance
+        Value: 1
+        Description: 
+    serializedStrings:
+      data: []
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data:
+      - Key: Destination Object
+        Value: {fileID: 0}
+        Description: 
+    serializedBools:
+      data:
+      - Key: Follow GameObject?
+        Value: 0
+        Description: 
+      - Key: Enforce Target Distance?
+        Value: 0
+        Description: 
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 040000000000000001000000050000000100000005000000
+    exposeToLLM: 000000000000
+  serializedObjectType: i5.VirtualAgents.AgentTasks.AdjustDistance
+  Guid: f4a6cb07c7926d46bb398a8a2cddfa1d
+  Position: {x: 440, y: 625}
+  Children: []
 --- !u!114 &-2521715529074332792
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -140,7 +355,7 @@ MonoBehaviour:
     exposeToLLM: 00
   serializedObjectType: i5.VirtualAgents.AgentTasks.AgentWaitTask
   Guid: 086e6dca45b90727198ddb1163aa42bd
-  Position: {x: 110, y: 375}
+  Position: {x: -220, y: 375}
   Children: []
 --- !u!114 &-2136808942041232216
 MonoBehaviour:
@@ -237,9 +452,9 @@ MonoBehaviour:
     exposeToLLM: 0000000000
   serializedObjectType: i5.VirtualAgents.ReadFromBlackboard
   Guid: 8bad24cea3a3a3319a5d229f4807b8e3
-  Position: {x: 330, y: 375}
+  Position: {x: 0, y: 375}
   Children:
-  - {fileID: 4503781461904832460}
+  - {fileID: -74164032937537462}
 --- !u!114 &-306410668697992958
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -287,8 +502,60 @@ MonoBehaviour:
     exposeToLLM: 00
   serializedObjectType: i5.VirtualAgents.AgentTasks.Whiteboard
   Guid: 99ca3cfe086437fa0914b723106237f9
-  Position: {x: -330, y: 375}
+  Position: {x: -660, y: 375}
   Children: []
+--- !u!114 &-74164032937537462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: WriteBlackboardData
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data:
+      - Key: Source
+        Value: Position
+        Description: 
+      - Key: Target
+        Value: Position
+        Description: 
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 0200000002000000
+    exposeToLLM: 0000
+  serializedObjectType: i5.VirtualAgents.WriteBlackboardData
+  Guid: 65f62a75853d81f05a83636b0955fcbb
+  Position: {x: 0, y: 500}
+  Children:
+  - {fileID: 4503781461904832460}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -315,6 +582,61 @@ MonoBehaviour:
   - {fileID: -2521715529074332792}
   - {fileID: 5395935429234196743}
   - {fileID: -7040608458997648201}
+  - {fileID: -74164032937537462}
+  - {fileID: 9145343016499612743}
+  - {fileID: -8300754695264742564}
+  - {fileID: -7259324506861581697}
+  - {fileID: -5460006944950855055}
+  - {fileID: 1920069259538181593}
+  - {fileID: -7413533012537157513}
+  - {fileID: 4052921758057747876}
+--- !u!114 &1920069259538181593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: SequencerNode
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data: []
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 
+    exposeToLLM: 
+  serializedObjectType: i5.VirtualAgents.BehaviourTrees.SequencerNode
+  Guid: d52ed40c6a0821297b7562e0d707f3b8
+  Position: {x: 550, y: 375}
+  Children:
+  - {fileID: -7259324506861581697}
+  - {fileID: -7413533012537157513}
 --- !u!114 &3489551960620351229
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -364,9 +686,63 @@ MonoBehaviour:
     exposeToLLM: 0000000000
   serializedObjectType: i5.VirtualAgents.ReadFromBlackboard
   Guid: ad3cafc21893c65b8a3224a35415d95c
-  Position: {x: 330, y: 250}
+  Position: {x: 0, y: 250}
   Children:
   - {fileID: -1997014172709875657}
+--- !u!114 &4052921758057747876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: RotateTowards
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data:
+      - Key: Destination
+        Value: {x: 0, y: 0, z: 0}
+        Description: 
+    serializedFloats:
+      data:
+      - Key: Speed
+        Value: 120
+        Description: 
+    serializedStrings:
+      data: []
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data:
+      - Key: Target
+        Value: {fileID: 0}
+        Description: 
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 040000000000000001000000
+    exposeToLLM: 000000
+  serializedObjectType: i5.VirtualAgents.AgentTasks.RotateTowards
+  Guid: c6ef783395f1135e399b7a4263585d4f
+  Position: {x: 660, y: 625}
+  Children: []
 --- !u!114 &4503781461904832460
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -381,7 +757,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Data:
     serializedVectors:
-      data: []
+      data:
+      - Key: Position
+        Value: {x: 0, y: 0, z: 0}
+        Description: 
     serializedFloats:
       data: []
     serializedStrings:
@@ -394,6 +773,9 @@ MonoBehaviour:
         Value: 
         Description: The name of an image that is referenced in one of the provided
           markdown files.
+      - Key: Stop Trigger
+        Value: Idle
+        Description: 
     serializedInts:
       data: []
     serializedGameobjects:
@@ -417,11 +799,11 @@ MonoBehaviour:
       data: []
     serializedListVectors:
       data: []
-    serializationOrder: 020000000200000005000000
-    exposeToLLM: 01010101010101010101010000000000000000
+    serializationOrder: 0200000002000000050000000000000002000000
+    exposeToLLM: 01010101010101010101010000000000000000000000000000000000
   serializedObjectType: i5.VirtualAgents.AgentTasks.SchedulePoint
   Guid: d93df2d832c0df68b928c2d978f18297
-  Position: {x: 330, y: 500}
+  Position: {x: 0, y: 625}
   Children: []
 --- !u!114 &5395935429234196743
 MonoBehaviour:
@@ -466,7 +848,7 @@ MonoBehaviour:
     exposeToLLM: 
   serializedObjectType: i5.VirtualAgents.BehaviourTrees.SelectorNode
   Guid: b6f90b81b9f713056bad3edaf4f1aa84
-  Position: {x: 0, y: 250}
+  Position: {x: -330, y: 250}
   Children:
   - {fileID: -7040608458997648201}
   - {fileID: -2521715529074332792}
@@ -516,8 +898,9 @@ MonoBehaviour:
   Position: {x: 0, y: 125}
   Children:
   - {fileID: 7031577054964114524}
-  - {fileID: 3489551960620351229}
   - {fileID: 5395935429234196743}
+  - {fileID: 3489551960620351229}
+  - {fileID: 9145343016499612743}
 --- !u!114 &7031577054964114524
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -567,6 +950,53 @@ MonoBehaviour:
     exposeToLLM: 0000000000
   serializedObjectType: i5.VirtualAgents.WriteBlackboardData
   Guid: 216f62d607af4585ba74bc0bd1c3e86b
-  Position: {x: -330, y: 250}
+  Position: {x: -660, y: 250}
   Children:
   - {fileID: -306410668697992958}
+--- !u!114 &9145343016499612743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273b94479bfe09f49a9b751d7f675d69, type: 3}
+  m_Name: SelectorNode
+  m_EditorClassIdentifier: 
+  Data:
+    serializedVectors:
+      data: []
+    serializedFloats:
+      data: []
+    serializedStrings:
+      data: []
+    serializedInts:
+      data: []
+    serializedGameobjects:
+      data: []
+    serializedBools:
+      data: []
+    serializedAudioClips:
+      data: []
+    serializedAudioSources:
+      data: []
+    serializedListFloats:
+      data: []
+    serializedTrees:
+      data: []
+    serializedQuaternions:
+      data: []
+    serializedListStrings:
+      data: []
+    serializedListVectors:
+      data: []
+    serializationOrder: 
+    exposeToLLM: 
+  serializedObjectType: i5.VirtualAgents.BehaviourTrees.SelectorNode
+  Guid: 205b7f82036a92b2ba17f98c03a8f289
+  Position: {x: 440, y: 250}
+  Children:
+  - {fileID: -8300754695264742564}
+  - {fileID: 1920069259538181593}
